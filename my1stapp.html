@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First Web Page</title>
+  </head>
+  <body style="font-family: Arial, sans-serif; line-height: 1.6; margin: 0">
+    <!-- Section 2: Hands-On HTML Practice -->
+    <!-- Part A: Basic Tags Practice -->
+    <header
+      id="top"
+      style="
+        padding: 24px;
+        background: #f5f7ff;
+        border-bottom: 1px solid #e5e7eb;
+      "
+    >
+      <h1 style="color: navy; margin: 0">Welcome to My Web Page</h1>
+      <p style="margin: 6px 0 0 0">
+        A practice page for learning the Internet and HTML basics.
+      </p>
+    </header>
+
+    <!-- Semantic nav with anchor links -->
+    <nav style="padding: 12px 24px; background: #eef2ff">
+      <a href="#about" style="margin-right: 16px">About Me</a>
+      <a href="#hobbies" style="margin-right: 16px">Hobbies</a>
+      <a href="#places" style="margin-right: 16px">Places to Visit</a>
+      <a href="#blog" style="margin-right: 16px">Mini Article</a>
+      <a href="#extras" style="margin-right: 16px">Extras</a>
+      <a href="#questions" style="margin-right: 16px">Questions</a>
+    </nav>
+
+    <main style="padding: 24px">
+      <!-- About section with paragraph -->
+      <section
+        id="about"
+        style="
+          margin-bottom: 32px;
+          background: #fff;
+          padding: 16px;
+          border: 1px solid #e5e7eb;
+        "
+      >
+        <h2 style="color: #0f172a; margin-top: 0">About Me</h2>
+        <p style="font-size: 18px">
+          Hi! I'm practicing HTML. I enjoy learning how the web works and
+          building simple pages. This is my first webpage created from scratch
+          using headings, paragraphs, lists, links, and images.
+        </p>
+        <p>
+          Favorite site:
+          <a
+            href="https://www.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google (opens in a new tab)
+          </a>
+        </p>
+        <img
+          src="https://via.placeholder.com/300x150"
+          alt="Placeholder banner"
+          style="max-width: 100%; height: auto; border: 1px solid #d1d5db"
+        />
+      </section>
+
+      <!-- Unordered list of hobbies -->
+      <section
+        id="hobbies"
+        style="
+          margin-bottom: 32px;
+          background: #fff;
+          padding: 16px;
+          border: 1px solid #e5e7eb;
+        "
+      >
+        <h2 style="color: #0f172a; margin-top: 0">My Favorite Hobbies</h2>
+        <ul>
+          <li>Coding small web pages</li>
+          <li>Reading tech blogs</li>
+          <li>Playing football</li>
+          <li>Listening to music</li>
+        </ul>
+      </section>
+
+      <!-- Ordered list of places to visit -->
+      <section
+        id="places"
+        style="
+          margin-bottom: 32px;
+          background: #fff;
+          padding: 16px;
+          border: 1px solid #e5e7eb;
+        "
+      >
+        <h2 style="color: #0f172a; margin-top: 0">
+          Top 3 Places I'd Like to Visit
+        </h2>
+        <ol>
+          <li>Kyoto, Japan</li>
+          <li>Reykjavík, Iceland</li>
+          <li>New Zealand</li>
+        </ol>
+        <img
+          src="https://via.placeholder.com/150"
+          alt="Small placeholder"
+          style="display: block; margin-top: 12px"
+        />
+      </section>
+
+      <!-- Article (blog-style) -->
+      <article
+        id="blog"
+        style="
+          margin-bottom: 32px;
+          background: #fff;
+          padding: 16px;
+          border: 1px solid #e5e7eb;
+        "
+      >
+        <h2 style="color: #0f172a; margin-top: 0">
+          Mini Article: Why HTML Matters
+        </h2>
+        <p>
+          HTML (HyperText Markup Language) gives structure to every web page.
+          Headings, paragraphs, lists, links, and images tell the browser what
+          each part of the page means. With a little CSS for style and
+          JavaScript for interactivity, HTML pages become full websites.
+        </p>
+      </article>
+
+      <!-- Extra content for the bonus -->
+      <section
+        id="extras"
+        style="
+          margin-bottom: 32px;
+          background: #fff;
+          padding: 16px;
+          border: 1px solid #e5e7eb;
+        "
+      >
+        <h2 style="color: #0f172a; margin-top: 0">Extras</h2>
+        <p style="font-size: 18px">Here is an extra list and another image:</p>
+        <ul>
+          <li>Goal: Learn more semantic tags</li>
+          <li>Goal: Practice more layouts</li>
+          <li>Goal: Build a portfolio</li>
+        </ul>
+        <img
+          src="https://via.placeholder.com/240x140"
+          alt="Another placeholder image"
+          style="max-width: 100%; height: auto; border: 1px solid #d1d5db"
+        />
+      </section>
+
+      <!-- Questions after experimenting -->
+      <section
+        id="questions"
+        style="
+          margin-bottom: 32px;
+          background: #fff;
+          padding: 16px;
+          border: 1px solid #e5e7eb;
+        "
+      >
+        <h2 style="color: #0f172a; margin-top: 0">
+          Questions After Experimenting
+        </h2>
+        <ol>
+          <li>
+            <strong
+              >What happens if you forget to close a tag like
+              &lt;h1&gt;?</strong
+            >
+            The browser may keep applying the heading style to the following
+            text until it encounters something that forces it to close, which
+            can break the layout or make content look wrong.
+          </li>
+          <li>
+            <strong
+              >What is the purpose of the &lt;a&gt; tag’s
+              <code>href</code> attribute?</strong
+            >
+            <code>href</code> tells the browser the destination URL for the
+            link—where to go when the link is clicked.
+          </li>
+          <li>
+            <strong
+              >How does saving your file as <code>.html</code> affect how your
+              browser opens it?</strong
+            >
+            The browser recognizes it as an HTML document and renders the markup
+            into a web page instead of showing raw text.
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer style="padding: 16px 24px; background: #0f172a; color: white">
+      <p style="margin: 0">Made by Me — thanks for visiting!</p>
+      <p style="margin: 4px 0 0 0">
+        <a href="#top" style="color: #c7d2fe">Back to top</a>
+      </p>
+    </footer>
+  </body>
+</html>
